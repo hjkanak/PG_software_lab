@@ -1,0 +1,17 @@
+Algorithm: Kruskal's MST
+MST edges:
+0 1 2
+1 2 3
+1 4 5
+0 3 6
+Total MST weight: 16
+
+Algorithm: Prim's MST
+MST edges:
+0 1 2
+1 2 3
+1 4 5
+0 3 6
+Total MST weight: 16
+
+Total weights equal: yes

@@ -1,0 +1,21 @@
+# compiled files
+build/
+*.o
+*.exe
+a.out
+
+# editor files
+.vscode/
+.idea/
+
+# temporary files
+*.tmp
+
+# very large generated test inputs (recreate with tools/generate_tests.sh)
+algorithms/**/tests/*_50000.txt
+algorithms/**/tests/*_100000.txt
+algorithms/graph/floyd_warshall/tests/fw_1000.txt
+algorithms/graph/floyd_warshall/tests/fw_2000.txt
+algorithms/ml/fastmap/tests/fm_03.txt
+algorithms/ml/fastmap/tests/fm_04.txt
+algorithms/ml/kmeans/tests/km_04.txt

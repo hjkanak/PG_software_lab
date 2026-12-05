@@ -1,0 +1,14 @@
+Dimensions: A 2 x 3, B 3 x 2
+
+Algorithm: GEMM Simple
+Result matrix:
+58 64
+139 154
+
+Algorithm: GEMM Blocking
+Block size: 64
+Result matrix:
+58 64
+139 154
+
+Results match: yes
